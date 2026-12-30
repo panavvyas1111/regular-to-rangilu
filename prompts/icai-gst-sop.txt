@@ -1,0 +1,3 @@
+﻿Create a practical SOP for monthly GST compliance in a CA firm, from client data collection to GSTR 1 and GSTR 3B filing, review, client approval, filing evidence and working paper closure. Include maker checker responsibility, exception handling, documentation and confidentiality controls.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

@@ -1,0 +1,10 @@
+Use Tally. Work only on the company that is open now and only read. Do not create or change anything.
+
+Review the books as an audit senior would and find entries that need a second look:
+1. Cash payments above ₹10,000 to one person in a day.
+2. Duplicate vouchers: same party, same amount, close dates.
+3. Parties whose GSTIN is missing or has an invalid format or check digit.
+4. Entries on the wrong side of a ledger, and negative cash or stock balances.
+5. Large round-figure journals in the last week of a month, and vouchers with no narration.
+
+Give one table: date, voucher type and number, ledger, amount, what looks unusual, and what I should ask. Put the most serious first. Call them points to check, not errors.

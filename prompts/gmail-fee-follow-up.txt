@@ -1,0 +1,10 @@
+﻿Use Gmail. Read only the emails I received from YOUR OTHER EMAIL ADDRESS in the last 3 days. They are client replies about our pending fees. Each email is from a different client, so go by the name signed at the end.
+
+1. Make a table: client, invoice number, amount billed, amount paid, balance, reason given, and promised date.
+2. Calculate the totals with code: billed, confirmed as paid, claimed as paid but without proof, and still to be collected. Check that they add up to the total billed.
+3. Tell me which client needs a personal call from the partner and why.
+4. Save a polite draft reply for each client, suited to their reason.
+
+Do not send anything.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

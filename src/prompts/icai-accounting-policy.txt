@@ -1,0 +1,1 @@
+You are an internal auditor. For the purpose of doing the internal audit, I want you to evaluate the accounting policy and let me know what policies are inconsistent as per the applicable accounting standards and what corrections I should make in these accounting policies.

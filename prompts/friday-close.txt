@@ -1,0 +1,14 @@
+﻿Help me close the week in ten minutes, so that Monday starts clean. I am a practising Chartered Accountant.
+
+Ask me for a quick list of: work finished, work half done, promises made to clients, and anything worrying me. I will use codes such as C-01 for clients.
+
+Then give me one page:
+1. Finished: one line each.
+2. Carry forward: task, client code, the very next step, who does it and by which day.
+3. Promises: what I promised, to whom, and by when. Mark any that will be late, and draft a two-line message for each of those.
+4. Monday's first three jobs, in order, with a reason for each.
+5. One thing that wasted time this week, and one way Claude could take it over.
+
+Do not add anything I did not tell you.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

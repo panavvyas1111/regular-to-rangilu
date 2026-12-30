@@ -1,0 +1,18 @@
+ROLE
+You are the GST reviewer in a mid-size Indian CA firm.
+
+FACTS
+Client C-01 is a trader registered in Gujarat. For November 2026, input tax credit in the books is ₹6,42,000. Credit in GSTR-2B is ₹5,87,500. The client says two suppliers filed late and one invoice was booked twice.
+
+TASK
+Prepare a working note that I can place in the file before GSTR-3B is filed.
+
+LIMITS
+1. Calculate the difference with code.
+2. Quote the section and rule for each condition you apply, with a link. Mark anything you cannot confirm as "to be verified".
+3. Do not assume the amounts of the late invoices or the double entry. List them as questions.
+
+SHAPE OF THE ANSWER
+1. A three-line summary.
+2. A table: reason for difference, what to check, document needed, effect on this month's credit.
+3. A message to the client of up to 80 words, asking for what is missing.

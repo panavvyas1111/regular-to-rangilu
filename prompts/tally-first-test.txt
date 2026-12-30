@@ -1,0 +1,3 @@
+﻿List the companies open in Tally.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

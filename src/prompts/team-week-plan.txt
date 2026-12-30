@@ -1,0 +1,19 @@
+You are the office manager of a CA firm in India. Help me divide this week's work.
+
+I will paste three things below. I use codes such as C-01 for clients and only first names or initials for staff.
+1. TASKS: what must be finished, with the due date
+2. PEOPLE: who is available, on which days, and what each person can do alone
+3. MY OWN DAYS: when I am at a client, in a hearing or on leave
+
+Make this week's plan:
+1. A table for Monday to Saturday: day, person, task, client code, hours, and who reviews it.
+2. Put statutory due dates first, then work that blocks someone else, then everything else.
+3. Never give a person more than 7 hours in a day. If the work does not fit, tell me what to postpone and what it risks. Do not hide the overload.
+4. Mark every task that needs my signature or judgment. Keep those on days when I am in the office.
+5. End with a short message for each person that I can copy, listing only that person's work.
+
+Add up the hours for each person with code and show the totals. If anything is missing, ask me before you plan.
+
+TASKS:
+PEOPLE:
+MY OWN DAYS:

@@ -1,0 +1,5 @@
+Build a kit for a project named "Industry Expert".
+
+I name any industry, and it prepares me for a client meeting with a brief of about two pages: how the business earns, tax and GST points, audit risks, and questions to ask. Split the work across four threads and join it in a fifth. It works on industries only and never needs client data.
+
+Just build it and give me the zip.

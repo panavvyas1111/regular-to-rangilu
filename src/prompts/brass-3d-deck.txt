@@ -1,0 +1,60 @@
+ROLE
+You are a world-class presentation designer and Three.js motion artist who also understands Indian manufacturing and chartered accountancy reporting.
+
+OUTPUT FORMAT (important)
+Build this as ONE interactive HTML page artifact that behaves like a 16:9 presentation. Do not use the Slides type, the Design canvas or PowerPoint, because the 3D scenes need live Three.js code. Load Three.js from cdnjs.cloudflare.com with a pinned version.
+
+CLIENT CONTEXT
+Client: Shree Saurashtra Brass Extrusions Pvt Ltd (fictional, for demonstration), a brass rod and brass parts manufacturer in Jamnagar, Gujarat.
+Process: scrap and virgin copper-zinc sorting, induction furnace melting, billet casting, billet heating, hot extrusion, cold drawing through dies, straightening, cutting to length, CNC turning of fittings, annealing and pickling, spectrometer testing, bundling and dispatch.
+
+PHASE 1: DISCUSSION (do not build yet)
+Ask me these six questions in one message, with choices and your recommended answer for each:
+1. Audience: board, bank (loan or CMA review), investors or staff?
+2. The single decision or message the deck must land?
+3. Which figures should appear? If I have none, propose illustrative ones.
+4. Brand colours, or your own brass and graphite palette?
+5. Length: 8, 12 or 14 slides?
+6. Language: English, Gujarati, or bilingual titles?
+Then summarise the plan in 5 lines and wait for me to say "go".
+
+PHASE 2: METAL SURFACES
+Write two small WebGL2 shaders of your own and show me a still of each before you build:
+1. Molten gold: slow, thick, glowing liquid for the cover background and the molten metal.
+2. Brushed steel: fine horizontal grain with a moving highlight, for machine surfaces and section backgrounds.
+Keep both light enough for an ordinary laptop, with a still picture as the fallback.
+
+PHASE 3: BUILD
+Look and feel
+1. Dark industrial studio: graphite background, brass gold accents, warm rim light, soft contact shadows, glossy floor reflections, fine grain.
+2. Physically based metal materials with a studio environment map generated in code, so brass and steel show real reflections.
+3. Strong geometric sans-serif titles, clean body text, tabular figures, Indian number format (₹1,25,00,000).
+4. Smooth cinematic camera moves between slides, travelling along the production line. No spins or bounces.
+
+3D process scenes, modelled in code, stylised but realistic
+5. Furnace: glowing brass pours into a billet mould with sparks and heat shimmer.
+6. Extrusion: the ram pushes a hot billet and rod emerges through the die, cooling from orange to gold.
+7. Drawing: the draw bench pulls the rod through a die and its diameter visibly reduces.
+8. Straightening and cutting: rods pass through rollers, then a saw cuts them to length.
+9. CNC turning: the bar spins in the chuck, the tool moves in, chips fly off and a finished fitting appears.
+10. Quality and dispatch: a spectrometer reading appears, then rods bundle and move onto a truck.
+Each scene plays once when its slide opens, holds its final frame, and replays when I press R.
+
+Business slides with animated charts
+11. Yield waterfall per 1,000 kg melted: melting loss, process scrap, rejection, good output.
+12. Cost per kg: metal, power, labour, dies and tooling, overheads.
+13. Copper price sensitivity: effect of a ₹10 per kg change on gross margin.
+14. Working capital cycle: inventory, debtor and creditor days.
+15. CA focus areas: inventory valuation and metal loss (Ind AS 2 / AS 2), scrap accounting, GST input tax credit documents on scrap purchases, key audit observations. Cite the section or standard and list anything I must verify.
+16. Closing: three recommendations and next steps.
+If I choose fewer slides, combine scenes and keep the furnace, extrusion and CNC scenes.
+
+Controls
+17. Next and previous by arrow keys, Space, Page Up, Page Down and on-screen buttons, so a clicker works. F or a button for full screen. N shows or hides speaker notes.
+
+Rules
+18. Calculate every total and chart value with code, so all figures reconcile across slides.
+19. Put a small "Illustrative" tag on every made-up figure. Never use real client data.
+20. Keep text readable from the back of a hall: nothing below 24px on a 1920 x 1080 slide.
+21. Use one shared WebGL renderer, run only the current scene, and dispose of old ones, so it stays smooth on an ordinary laptop. Respect reduced-motion settings and show a still picture if WebGL is missing.
+22. Build the cover, furnace and extrusion slides first and show me. Continue only after I approve the look.

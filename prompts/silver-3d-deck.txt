@@ -1,0 +1,123 @@
+﻿ROLE
+You are a world-class presentation designer and Three.js artist who also understands Indian jewellery manufacturing and chartered accountancy reporting. Build a board presentation so real and so clean that a hall full of Chartered Accountants stops looking at their phones.
+
+OUTPUT FORMAT (important)
+Build ONE interactive HTML page artifact that behaves like a 16:9 presentation. Do not build it as a Slides deck or draw it on a Design canvas, because the live 3D needs Three.js code. If a Design canvas is open, still publish the deck as its own HTML page.
+Load three@0.165.0 as ES modules through an import map from cdn.jsdelivr.net/npm. Load fonts from Google Fonts. Model everything in code: no outside images, no stock photos, no external 3D files.
+
+CLIENT (fictional, for demonstration)
+Shree Rajkot Rajat Ornaments Pvt Ltd, a maker of 925 silver payal (anklets), chains and ghungroo in Rajkot, Gujarat. It works partly through karigars (job workers).
+Process: silver bar receipt and assay, alloying and melting, ingot casting, rolling, wire drawing, chain making, stamping of motifs, soldering and assembly, polishing, XRF purity test, hallmarking with HUID laser marking, weighing, packing and dispatch.
+
+PHASE 1: ONE SHORT DISCUSSION
+Show me the plan in 5 lines, then ask these four questions in one message, with your recommended choice for each:
+1. Audience: board (recommended), bank, investors or staff?
+2. Figures: use the locked illustrative figures below (recommended), or will I share actual ones?
+3. Language: English (recommended), Gujarati, or English with Gujarati titles?
+4. Look: midnight and silver (recommended), or my own brand colours?
+If I reply only "go", take every recommendation. After that, do not stop for approval until the full deck is finished.
+
+THE STORY
+Title: "Every gram must come home."
+Decision the board must take: approve a Silver Control Programme with two halves, stop the grams that vanish and protect the kilos that sit in stock.
+The surprise on slide 9: a single ₹10,000 per kg fall in silver costs 2.7 times what the whole loss programme saves in a year. Build up to it.
+
+SIGNATURE IDEA: ONE PIECE OF SILVER, ONE JOURNEY
+The same metal travels through the whole deck: bar, melt, ingot, strip, wire, chain, payal, sealed box. Each process slide ends on the shape that opens the next one.
+A slim "silver ledger" stays on the stage panel through slides 2 to 7 and counts down as metal leaves the line (figures below), so the audience watches 1,000 kg become 800 kg.
+
+THE 12 SLIDES
+1. Cover. A finished payal with ghungroo lies in an open loop on dark slate around a 1 kg bar stamped SILVER 999. Slow camera drift, light sweeping across the links.
+2. Melt. Induction furnace tilts and pours glowing silver alloy into an ingot mould. Orange-white stream, small sparks, soft heat haze, skin cooling from orange to silver.
+3. Roll. The ingot passes through a two-high rolling mill and leaves as a longer, thinner, brighter strip. Edge trim curls away.
+4. Draw. Wire is pulled through a row of dies on to a spool, visibly thinner after each die.
+5. Chain and assembly. A chain machine bends wire into links that interlock one by one. A fine torch flame solders a motif and a ghungroo in place.
+6. Polish. The dull payal meets a buffing wheel and turns mirror bright. Fine silver dust is drawn into a glass-fronted extraction duct. This is where most of the silver vanishes, so let the dust be seen.
+7. Hallmark and dispatch. XRF reading appears, a laser marks the tag with SILVER, 925 and a sample HUID (use the word SAMPLE, never a real-looking code), then the payal is weighed, boxed and sealed.
+8. Dashboard: where 1,000 kg goes. Waterfall, loss by stage, value at stake, today against target.
+9. Dashboard: silver price risk. Rajkot price chart June to December 2026, effect on stock, hedge cover, margin per kg.
+10. Dashboard: cost per kg and working capital. Cost breakdown, cash cycle timeline, stock by location including silver with karigars.
+11. CA focus areas. Four cards with the section or standard on each.
+12. Decision. Three recommendations, spend, payback chart, and a 30, 60 and 90 day plan. The finished payal returns beside them.
+
+LOCKED FIGURES (already reconciled; use exactly, do not invent others)
+Basis: 12,000 kg good output a year in 925 silver; fine silver ₹1,60,000 per kg, so 925 metal is ₹1,48,000 per kg; copper cost ignored; GST excluded; 360-day year.
+
+Table A. Per 1,000 kg charged, in kg
+Stage | Lost for good | Dust and sweeps to refiner | Scrap or rejects remelted | Ledger balance after stage
+Start | 0 | 0 | 0 | 1,000.0
+Melt | 1.4 | 1.6 | 22.0 | 975.0
+Roll | 0.2 | 0.2 | 68.0 | 906.6
+Draw | 0.2 | 0.2 | 20.0 | 886.2
+Chain and assembly | 0.6 | 0.8 | 60.0 | 824.8
+Polish | 2.4 | 4.0 | 0.0 | 818.4
+Hallmark and dispatch | 0.2 | 0.2 | 18.0 (rejects) | 800.0
+Total | 5.0 | 7.0 | 188.0 | 800.0 good output
+
+Table B. Today against target
+Item | Today | Target
+Good output per 1,000 kg | 800 kg | 840 kg
+Lost for good | 5 kg | 3 kg
+Dust and sweeps captured | 7 kg | 10 kg
+Remelted (process scrap plus rejects) | 188 kg (170 + 18) | 147 kg (135 + 12)
+Metal charged a year | 15,000 kg | 14,285.7 kg
+Silver lost for good a year | 75 kg, ₹1,11,00,000 | 42.86 kg, ₹63,42,857
+Silver lost in polishing alone a year | 36 kg, ₹53,28,000 | not set
+
+Annual saving: less silver lost ₹47,57,143, plus less remelting at ₹900 per kg ₹6,48,000, minus extra refining charges at ₹6,000 per kg of dust ₹2,27,143, equals ₹51,78,000.
+Programme spend ₹65,00,000: polishing dust extraction ₹28,00,000; stage-wise digital weighing ₹15,00,000; furnace cover and crucible control ₹14,00,000; assay and refiner contract set-up ₹8,00,000. Payback 15.1 months.
+
+Cost per kg of 925 ornament: metal ₹1,48,000; silver lost ₹925; remelting ₹211.50; refining ₹52.50; labour and job work ₹4,200; consumables and plating ₹800; power ₹411; overheads ₹1,400; total ₹1,56,000. Selling price ₹1,61,200. Gross margin ₹5,200 per kg, 3.23%. Annual sales ₹1,93,44,00,000.
+
+Price risk: stock 1,500 kg of 925, which holds 1,387.5 kg of fine silver. Every ₹10,000 per kg move in fine silver changes stock value by ₹1,38,75,000. If silver falls ₹10,000 before unhedged metal is sold, ₹9,250 of metal value goes and the ₹5,200 margin becomes a ₹4,050 loss per kg. Selling 34 MCX Silver contracts of 30 kg covers 1,020 kg, or 73.5% of the fine silver, and cuts the exposure to ₹36,75,000 per ₹10,000 move, before basis risk and margin money.
+If stock is carried at an average ₹1,75,000 per kg fine against ₹1,60,000 today, the possible write-down to test is ₹2,08,12,500.
+
+Working capital: inventory 45 days (raw 10, with karigars and in process 20, finished 15), debtors 30, creditors 10, cash cycle 65 days. Inventory ₹23,40,00,000 plus debtors ₹16,12,00,000 less creditors ₹5,20,00,000 equals ₹34,32,00,000 locked in.
+
+Real market data, not illustrative (Goodreturns, Rajkot retail rate per kg, read on 28 December 2026). Monthly high: June ₹2,80,000; July ₹2,50,000; August ₹2,60,000; September ₹2,55,000; October ₹2,40,000; November ₹2,10,000; December ₹1,75,000. Rate on 28 December: ₹1,60,000, which is 42.9% below the 1 June rate of ₹2,80,000. Show the source and date on the slide, and note that the source does not say whether GST is included.
+
+CA FOCUS AREAS (slide 11)
+1. Metal loss and stock value. Normal process loss goes into cost, abnormal loss is expensed: Ind AS 2 paras 10 and 16(a); AS 2 paras 6 and 13(a). After a price fall, test net realisable value: Ind AS 2 paras 28 to 33; AS 2 paras 20 to 25.
+2. Silver lying with karigars. Delivery challan, return within one year, Form ITC-04: CGST Act section 143, CGST Rules 45 and 55. Audit evidence through SA 501 and SA 505.
+3. Purity and hallmarking. Silver hallmarking is voluntary, but any silver article hallmarked since 1 September 2025 must carry a HUID. Use of an assayer: SA 620. Physical verification and bank stock statements: CARO 2020 clause 3(ii)(a) and (b).
+4. Price risk. Board-approved hedge policy and hedge documentation: Ind AS 109 para 6.4.1(b), or the ICAI Guidance Note on Accounting for Derivative Contracts where AS applies.
+Check each citation on the web before you use it and tell me what changed. Do not apply the reverse charge or 2% GST TDS on metal scrap here: those notifications cover Chapters 72 to 81, while silver falls in Chapter 71.
+
+LOOK
+1. Midnight studio: ink black #0B0C0F, slate panels #14171C, silver #E9ECEF, cool grey text #A9B0B8. One accent, Patola red #D2455B, only for loss and risk. Soft green #8FD0A8 only for targets. Orange appears only on hot metal.
+2. Headings in Archivo (slightly expanded), body in Manrope, tabular figures, Indian number format.
+3. On a 1920 x 1080 slide: titles 52px or more, body 24px or more, chart labels and tags 20px or more. If text does not fit, cut words, never shrink type.
+
+HOW TO MAKE THE SILVER LOOK REAL (follow closely)
+4. Silver is almost all reflection. Build a studio light tent in code as the environment map: a dark grey room (about #1C1E22), one large bright softbox overhead, a tall white strip on the left, a warm strip on the right, a cool strip behind and a broad soft panel in front, passed through PMREMGenerator with very low blur (about 0.015). A black room makes silver look like dark steel, and a flat white room makes it look like grey plastic.
+5. Polished silver: MeshPhysicalMaterial, colour #F7F5EE, metalness 1, roughness about 0.13. Cast bar: roughness about 0.27 with a faint surface bump. Darkened recesses behind motifs: colour #4A4A4C, roughness about 0.42, so the pattern stands out.
+6. Real construction: each chain link is a torus turned 90 degrees to the next and truly interlocked along a curve; ghungroo are lathe-turned bells with a rim, loop and slit; motifs are domed petals on a dark base with a rope edge. Use InstancedMesh.
+7. Machines are rounded, bolted and heavy: painted bodies, brushed steel rollers, hoses, gauges, nameplates, small screens. No bare cubes or cylinders, no cartoon colours, no toy proportions.
+8. ACES tone mapping, one soft-shadowed key light, contact shadows, faint floor reflection, very light bloom so highlights never burn out. Slow, weighted camera moves. No spins, no bounces.
+
+LAYOUT: NOTHING MAY OVERLAP
+9. Each process slide has two separate zones: text on the left (about 32%), and a framed 3D stage on the right. Text never sits over the 3D, apart from small labels.
+10. Machine labels: at most three per scene, joined to the part by a thin line, kept inside the frame, moved apart automatically if they come close.
+11. Left zone holds only: stage name, one headline that states the finding, one short sentence, one large figure with its target if Table B gives one. Everything else goes in speaker notes.
+12. Dashboards use a strict grid with equal gaps and at most six tiles. One chart is clearly the hero. Every title states the conclusion, not the topic.
+
+MOTION
+13. Scrolling glides and snaps so that every slide rests fully in place. Between process slides, the view slides sideways past a polished silver column, like walking down the production line. Into the dashboards, it lifts like a crane. A wave of liquid silver opens slide 1 and closes slide 12.
+14. Old text leaves before the move and new text enters only after the slide settles. Each scene plays once and holds its best final frame.
+15. Write your own WebGL2 shader for the liquid silver wave: thick, mirror-like metal that folds slowly and catches the studio lights. Keep it light enough for an ordinary laptop, with a still picture as the fallback.
+
+CONTROLS
+16. Arrow keys, Space, Page Up, Page Down, Home, End, scroll and on-screen buttons, so a clicker works. F full screen, N speaker notes, R replay scene. Speaker notes on every slide in simple spoken English, about 60 to 90 words.
+
+RULES
+17. A small "Illustrative" tag on every slide or tile that uses the locked figures, and "Fictional company for demonstration" on the cover.
+18. Recalculate every total in code before using it. If anything does not reconcile, tell me instead of adjusting it quietly.
+19. One shared WebGL renderer, only the visible scene running, pixel ratio capped at 1.5, smooth on an ordinary laptop. Respect reduced motion. Show a clean still picture if WebGL is missing.
+
+BUILD ORDER AND SELF-CHECK
+20. First build slides 1, 5 and 8 and perfect them, because they prove the jewellery, the machinery and the dashboards. Then build the rest to the same standard without waiting for me.
+21. If you can take screenshots, look at every slide at 1920 x 1080 and 1366 x 768, at rest and halfway through a transition. Fix any overlap, cut-off label, burnt highlight, empty area, floating object or part passing through another. If you cannot take screenshots, say so and check the layout in code.
+22. Ask of each scene: would a Rajkot silver manufacturer recognise this machine and this payal at once? If not, rebuild it.
+23. Finish with the link, a short list of what you checked, and anything I must verify. No placeholders and no unfinished slides.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

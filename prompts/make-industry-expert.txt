@@ -1,0 +1,7 @@
+﻿Build a kit for a project named "Industry Expert".
+
+I name any industry, and it prepares me for a client meeting with a brief of about two pages: how the business earns, tax and GST points, audit risks, and questions to ask. Split the work across four threads and join it in a fifth. It works on industries only and never needs client data.
+
+Just build it and give me the zip.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

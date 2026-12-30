@@ -1,0 +1,11 @@
+﻿Design a one-page visual summary that a CA can give to a small business owner.
+
+Topic: "Where did my profit go?" It explains why a business can show profit and still have no cash.
+
+Use these made-up figures and label them "Illustration": profit ₹24,00,000; increase in debtors ₹11,00,000; increase in stock ₹8,00,000; loan instalments ₹6,00,000; owner's drawings ₹7,00,000; increase in creditors ₹3,00,000. Calculate the change in cash with code and show the path from profit to cash as one clear picture.
+
+Look: A4 portrait, one strong visual idea, large numbers, two colours besides black, no stock photos, no decoration that carries no meaning. A shop owner should understand it in 20 seconds.
+
+Before you finish, check that the figures add up, nothing overlaps and every word is readable when printed.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

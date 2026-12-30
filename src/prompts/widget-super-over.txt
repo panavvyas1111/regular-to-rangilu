@@ -1,0 +1,18 @@
+Make me a Home Screen widget game called Super Over. It is a six-ball cricket chase that I play by tapping.
+
+How it plays
+1. Each game sets a random target between 10 and 18 runs. I have 6 balls and 2 wickets.
+2. For every ball I choose one of three buttons: Safe, Smart or Big Hit.
+   Safe: 0, 1 or 2 runs, with very little risk.
+   Smart: 0, 1, 2 or 4 runs, with some risk.
+   Big Hit: 0, 4 or 6 runs, with a high risk of getting out.
+3. Each result is random and decided only when I tap.
+4. The game ends when I reach the target, lose 2 wickets or finish 6 balls. One run short of the target is a tie.
+
+On the widget
+5. Show the runs needed and balls left in very large text, for example "9 needed from 3".
+6. Show six circles for the balls, filled with the result of each one: 0, 1, 2, 4, 6 or W.
+7. At the end, show Won, Lost or Tied in large text with a New Game button in the same place.
+8. Keep my total wins and best winning streak.
+
+Look: a night stadium feel with deep green and bright floodlight yellow, bold scoreboard numbers readable from a distance. No team names, logos or real players. Every size must be fully playable.

@@ -1,0 +1,11 @@
+Use Gmail. Read only the emails I received from YOUR OTHER EMAIL ADDRESS in the last 3 days. Each email is from a different client, so go by the name signed at the end.
+
+From every client I need five documents for last month:
+(1) bank statements, (2) sales register, (3) purchase invoices, (4) expense bills, (5) stock statement.
+
+1. Make a table with clients in rows and the five documents in columns. Mark each as Received, Partly received, Promised or Missing. If a client promised a day, show it.
+2. If a client says everything is sent but something is not in their list, point it out.
+3. Tell me how many clients are complete and which client I should call first.
+4. Save a polite reminder as a draft for each client with something pending, naming only their pending documents.
+
+Do not send anything.

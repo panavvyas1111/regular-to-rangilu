@@ -1,0 +1,5 @@
+﻿Problem: C-01 makes machine parts. Sales grew from ₹8 crore to ₹11 crore in one year, but the cash credit limit is fully used every month. Debtors moved from 48 days to 81 days and stock from 40 days to 62 days. Gross margin is steady at 22%.
+
+What is wrong, and what should the owner do in the next 30 days?
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

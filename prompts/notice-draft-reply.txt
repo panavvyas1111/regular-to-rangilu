@@ -1,0 +1,16 @@
+﻿You are assisting a chartered accountant with an income tax scrutiny assessment. The notice under section 142(1) for Assessment Year 2025-26 is attached. Identifying details have been masked, so keep every masked value exactly as it appears.
+
+TASK
+Draft a reply to points (a), (b) and (c) of the Annexure: cash payments, tax not deducted at source, and unsecured loans.
+
+RULES
+1. Apply the Income-tax Act, 1961, because the notice is for Assessment Year 2025-26.
+2. For each point, give the facts, the submission, and the section, rule and case law that support it. Give the full citation of every case.
+3. Cite a case only if you are sure it exists and supports the point. If you are not sure, write [authority to be verified].
+4. Show the calculation for every disallowance you discuss.
+5. Where a fact or document is missing, write [client to confirm]. Do not assume it.
+
+FORMAT
+A formal letter to the Assessing Officer with one heading for each point, within 600 words. After the letter, add a list of the documents to enclose and a list of the points I should verify before signing.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

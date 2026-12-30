@@ -1,0 +1,648 @@
+﻿old_section_1961,new_section_2025,subject
+1,1,
+2,2,Definitions
+3,3,"Previous year, now tax year"
+4,4,Charge of income-tax
+5,5,Scope of total income
+5A,10,
+6,6,Residence in India
+7,7,
+8,7,
+9,9,Income deemed to accrue in India
+9A,9,
+9B,8,
+10,11,Exempt incomes
+10(10),19,Gratuity
+10(10A),19,Commuted pension
+10(10AA),19,Leave encashment
+10(10B),19,Retrenchment compensation
+10(10C),19,Voluntary retirement
+10(13A),11 and Sch. III,House rent allowance
+10AA,144,SEZ units
+11,332 to 355,Charitable trust income
+12,332 to 355,
+12A,332,Trust registration conditions
+12AB,332,Trust registration procedure
+12AC,351 to 353,
+13,332 to 355,When trust exemption is lost
+13A,12,
+13B,12,
+14,13,Heads of income
+14A,14,Expenditure on exempt income
+15,15,Salaries
+16,19,Deductions from salary
+17,16 to 18,"Salary, perquisites, profits in lieu"
+22,20,Income from house property
+23,21,Annual value
+24,22,House property deductions
+25,22,
+25A,23,
+26,24,
+27,25,
+28,26,Business income
+29,27,
+30,28,"Rent, rates, repairs, insurance"
+31,28,Repairs of plant and machinery
+32,33,Depreciation
+33AB,48,
+33ABA,49,
+35,45,Scientific research
+35ABA,52,
+35ABB,52,
+35AD,46,Specified business capital spend
+35CCC,47,
+35CCD,47,
+35D,44,Preliminary expenses
+35DD,52,
+35DDA,52,
+35E,51,
+36,29 to 32,Other business deductions
+37,34,General business expenditure
+38,28 / 33,
+40,35,Amounts not deductible
+40(a)(i),35(b)(ii),"TDS default, non-resident payee"
+40(a)(ia),35(b)(i),"TDS default, resident payee"
+40(b),35(e),Partner salary and interest
+40A,36,Expenses not deductible in certain cases
+40A(2),36(2),Payments to related persons
+40A(3),36(4),Cash payments above the limit
+40A(3A),36(5),Later cash payment of an expense
+41,38,Profits chargeable to tax
+42,54,
+43,39 / 41,Definitions for business income
+43A,42,Exchange rate changes
+43AA,43,
+43B,37,Deductions only on actual payment
+43C,40,
+43CA,53,"Stamp value, land held as stock"
+43CB,57,
+43D,56,
+44,55,
+44A,50,
+44AA,62,Books of account
+44AB,63,Tax audit
+44AD,58(2) Sl. 1,"Presumptive tax, business"
+44ADA,58(2) Sl. 3,"Presumptive tax, profession"
+44AE,58(2) Sl. 2,"Presumptive tax, goods carriages"
+44B,61,
+44BB,61,
+44BBA,61,
+44BBB,61,
+44BBC,61,
+44BBD,61,
+44C,60,
+44DA,59,
+44DB,64 / 65,
+45,67,Capital gains
+46,68,
+46A,69,
+47,70,Transactions not regarded as transfer
+47A,71,
+48,72,Computing capital gains
+49,73,Cost in certain cases
+50,74,Depreciable assets
+50A,75,
+50AA,76,
+50B,77,Slump sale
+50C,78,"Stamp value, land and building"
+50CA,79,Fair value of unquoted shares
+50D,80,
+51,81,
+54,82,"Exemption, house to house"
+54B,83,"Exemption, agricultural land"
+54D,84,
+54EC,85,"Exemption, specified bonds"
+54F,86,"Exemption, other asset to house"
+54G,87,
+54GA,88,
+54H,89,
+55,90,Cost of acquisition and improvement
+55A,91,
+56,92,Income from other sources
+56(2)(x),92(2)(m),Gifts and low-price receipts
+57,93,"Deductions, other sources"
+58,94,
+59,95,
+60,96,
+61,97,
+62,97,
+63,98,
+64,99,Clubbing of income
+65,100,
+66,101,
+67A,309,
+68,102,Unexplained cash credits
+69,103,Unexplained investments
+69A,104,Unexplained money
+69B,103 / 104,Investments not fully disclosed
+69C,105,Unexplained expenditure
+69D,106,Borrowing on hundi
+70,108,Set off within the same head
+71,109,Set off across heads
+71B,110,House property loss carried forward
+72,112,Business loss carried forward
+72A,116,Losses in amalgamation
+72AA,117,
+72AB,118,
+73,113,Speculation loss
+73A,114,
+74,111,Capital loss carried forward
+74A,115,
+78,119,
+79,119,"Losses, change in shareholding"
+79A,120,
+80,121,Loss return condition
+80A,122,Limits on deductions
+80AB,122,
+80AC,122,Return needed to claim deductions
+80B,122,
+80C,123,"Life insurance, PF, tuition and similar"
+80CCC,123,Pension fund contributions
+80CCD,124,National Pension System
+80CCE,123,
+80CCH,125,
+80D,126,Health insurance
+80DD,127,Dependant with disability
+80DDB,128,Specified medical treatment
+80E,129,Education loan interest
+80EE,130,
+80EEA,131,Affordable housing loan interest
+80EEB,132,
+80G,133,Donations
+80GG,134,Rent paid without HRA
+80GGA,135,
+80GGB,136,
+80GGC,137,
+80IA,138,Infrastructure undertakings
+80IAB,139,
+80IAC,140,Eligible start-ups
+80IB,141,
+80IBA,142,Affordable housing projects
+80IE,143,
+80JJA,145,
+80JJAA,146,Employment of new employees
+80LA,147,
+80M,148,Inter-corporate dividends
+80P,149 / 150,Co-operative societies
+80QQB,151,
+80RRB,152,
+80TTA,153,Savings account interest
+80TTB,153,"Deposit interest, senior citizens"
+80U,154,Person with disability
+86,310,
+87,155,
+87A,156,Rebate for individuals
+89,157,Relief on salary arrears
+89A,158,
+90,159,Double tax agreements
+90A,159,
+91,160,Relief where no agreement
+92,161,Arm's length computation
+92A,162,
+92B,163,International transaction
+92BA,164,
+92C,165,Arm's length price
+92CA,166,Reference to transfer pricing officer
+92CB,167,
+92CC,168,
+92CD,169,
+92CE,170,
+92D,171,Transfer pricing documents
+92E,172,Transfer pricing accountant's report
+92F,173,
+93,174,
+94,175,
+94A,176,
+94B,177,
+95,178,
+96,179,
+97,180,
+98,181,
+99,182,
+100,183,
+101,183,
+102,184,
+110,190,
+111,191,
+111A,196,"Short-term gains, listed equity"
+112,197,Long-term gains
+112A,198,"Long-term gains, listed equity"
+113,192,
+115A,207,
+115AB,208,
+115AC,209,
+115ACA,193,
+115AD,210,
+115B,194,
+115BA,199,
+115BAA,200,Company concessional tax option
+115BAB,201,New manufacturing companies
+115BAC,202,New tax regime
+115BAD,203,
+115BAE,204,New manufacturing co-operatives
+115BB,194,Lottery and game winnings
+115BBA,211,
+115BBC,332 to 355,
+115BBE,195,Tax on unexplained income
+115BBF,194,
+115BBG,194,
+115BBH,194,Virtual digital assets
+115BBI,332 to 355,
+115BBJ,194,Online game winnings
+115C,212,
+115D,213,
+115E,214,
+115F,215,
+115G,216,
+115H,217,
+115I,218,
+115JAA,206,
+115JB,206,Minimum alternate tax
+115JC,206,Alternate minimum tax
+115JD,206,
+115JE,206,
+115JEE,206,
+115JF,206,
+115JG,219,
+115JH,220,
+115TCA,221,
+115TD,351 to 355,
+115TE,351 to 355,
+115TF,351 to 355,
+115U,222,
+115UA,223,
+115UB,224,
+115V,235,
+115VA,225,
+115VB,226,
+115VC,235,
+115VD,235,
+115VE,226,
+115VF,226,
+115VG,227,
+115VH,227,
+115VI,228,
+115VJ,228,
+115VK,229,
+115VL,230,
+115VM,230,
+115VN,229,
+115VO,228,
+115VP,231,
+115VQ,231,
+115VR,231,
+115VS,231,
+115VT,232,
+115VU,232,
+115VV,232,
+115VW,232,
+115VX,227,
+115VY,233,
+115VZ,233,
+115VZA,232,
+115VZB,234,
+115VZC,234,
+116,236,
+117,237,
+118,238,
+119,239,CBDT instructions
+119A,240,
+120,241,
+124,242,
+127,243,Transfer of cases
+129,244,
+130,245,
+131,246,Summons and discovery
+132,247,Search and seizure
+132(4),247(6),Statement during search
+132A,248,Requisition of books
+132B,250,Application of seized assets
+133,252,Power to call for information
+133A,253,Survey
+133B,254,
+133C,259,
+134,255,
+135,256,
+135A,260,
+136,257,
+138,258,
+139,263,Return of income
+139(1),263(1),Return by the due date
+139(4),263(4),Belated return
+139(5),263(5),Revised return
+139(8A),263(6),Updated return
+139(9),263(7),Defective return
+139A,262,PAN
+139AA,262,Aadhaar linking
+139B,264,
+139D,263,
+140,265,Who verifies the return
+140A,266,Self-assessment tax
+140B,267,
+142,268,Inquiry before assessment
+142(1),268(1),Notice calling for information
+142(2A),268(5),Special audit
+142(3),268(12),Opportunity to be heard
+142A,269,Reference to valuation officer
+143,270,Assessment
+143(1),270(1),Processing and intimation
+143(2),270(8),Scrutiny notice
+143(3),270(10),Scrutiny assessment order
+144,271,Best judgment assessment
+144A,272,
+144B,273,Faceless assessment
+144BA,274,
+144C,275,Dispute resolution panel
+145,276,Method of accounting
+145(3),276(3),Books rejected
+145A,277,Inventory valuation
+145B,278,
+147,279,Income escaping assessment
+148,280,Reassessment notice
+148A,281,Procedure before reassessment notice
+149,282,Time limit for reassessment notice
+150,283,
+151,284,Sanction for reassessment notice
+152,285,
+153,286,Time limit for assessment
+154,287,Rectification
+155,288,
+156,289,Notice of demand
+156A,290,
+157,291,
+158A,375,
+158AB,376,
+158B,301,
+158BA,292,
+158BB,293,
+158BC,294,Block assessment procedure
+158BD,295,
+158BE,296,
+158BF,297,
+158BFA,298,
+158BG,299,
+158BH,300,
+159,302,
+160,303,
+161,304,
+162,305,
+163,306,Agent of non-resident
+164,307,
+164A,308,
+165,304,
+166,304,
+167,304,
+167A,324,
+167B,311,
+167C,331,
+168,312,
+169,312,
+170,313,
+170A,314,
+171,315,
+172,316,
+173,422,
+174,317,
+174A,318,
+175,319,
+176,320,
+177,321,
+178,322,
+179,323,"Director liability, private company"
+184,325,Assessment as a firm
+185,326,
+187,327,
+188,328,
+188A,329,
+189,330,
+190,390,Deduction at source and advance payment
+191,391,
+192,392,TDS on salary
+192A,392(7),TDS on PF balance
+193,393(1) Sl. 5(i),TDS on interest on securities
+194,393(1) Sl. 7,TDS on dividend
+194A,393(1) Sl. 5(ii)/(iii),TDS on other interest
+194B,393(3) Sl. 1,TDS on lottery winnings
+194BA,393(3) Sl. 2,TDS on online game winnings
+194BB,393(3) Sl. 3,
+194C,393(1) Sl. 6(i),TDS on contractors
+194D,393(1) Sl. 1(i),TDS on insurance commission
+194DA,393(1) Sl. 8(i),TDS on life insurance payout
+194E,393(2),
+194EE,393(3) Sl. 6,
+194G,393(3) Sl. 4,
+194H,393(1) Sl. 1(ii),TDS on commission or brokerage
+194I,393(1) Sl. 2(ii),TDS on rent
+194IA,393(1) Sl. 3(i),TDS on property purchase
+194IB,393(1) Sl. 2(i),TDS on rent by individuals
+194IC,393(1) Sl. 3(ii),TDS on joint development agreement
+194J,393(1) Sl. 6(iii),TDS on professional and technical fees
+194K,393(1) Sl. 4(i),TDS on mutual fund income
+194LA,393(1) Sl. 3(iii),TDS on compulsory acquisition
+194LB,393(2),
+194LBA,393(1) Sl. 4(ii),
+194LBB,393(1) Sl. 4(iii),
+194LBC,393(1) Sl. 4(iv),
+194LC,393(2),
+194M,393(1) Sl. 6(ii),TDS by individuals on contracts and fees
+194N,393(3) Sl. 5,TDS on cash withdrawal
+194O,393(1) Sl. 8(v),TDS by e-commerce operator
+194P,393(1) Sl. 8(iii),TDS for specified senior citizens
+194Q,393(1) Sl. 8(ii),TDS on purchase of goods
+194R,393(1) Sl. 8(iv),TDS on benefits and perquisites
+194S,393(1) Sl. 8(vi),TDS on virtual digital assets
+194T,393(3) Sl. 7,TDS on payments to partners
+195,393(2),TDS on non-resident payments
+195A,393,
+196,393,
+196A,393(2),
+196B,393(2),
+196C,393(2),
+196D,393(2),
+197,395,Lower or nil deduction certificate
+197A,393,
+198,396,
+200,397,Duty to deposit TDS and file statements
+200A,399,Processing of TDS statements
+201,398,Default in TDS
+201(1),398(1),"Treated as in default, TDS"
+201(1A),398(3),Interest on TDS default
+203,395,TDS certificate
+203A,397,TAN
+205,401,
+206A,397,
+206AA,397,Higher TDS without PAN
+206C,394,Tax collected at source
+206CB,399,
+206CC,397,
+207,403,Advance tax liability
+208,404,When advance tax applies
+209,405,Computing advance tax
+210,406,
+211,408,Advance tax instalments
+218,409,
+219,410,
+220,411,When tax is payable
+220(6),411(12),Stay of demand
+221,412,
+222,413,
+223,414,
+224,413,
+225,415,
+226,416,Other modes of recovery
+227,417,
+228A,418,
+229,419,
+230,420,
+232,421,
+234A,423,"Interest, late return"
+234B,424,"Interest, advance tax default"
+234C,425,"Interest, advance tax deferment"
+234D,426,Interest on excess refund
+234E,427,"Fee, late TDS statement"
+234F,428,"Fee, late return"
+234G,429,
+234H,430,"Fee, late Aadhaar linking"
+237,431,Refunds
+238,432,
+239,433,
+239A,434,
+240,435,
+242,436,
+244A,437,Interest on refunds
+245,438,Set off of refund
+245MA,379,
+245N,380,
+245OB,381,
+245P,382,
+245Q,383,
+245R,384,
+245RR,385,
+245T,386,
+245U,387,
+245V,388,
+245W,389,
+246,356,
+246A,357,Appeals to Commissioner (Appeals)
+249,358,Form and time limit of appeal
+250,359,Procedure in appeal
+251,360,Powers of Commissioner (Appeals)
+252,361,
+252A,361,
+253,362,Appeal to the Tribunal
+254,363,Orders of the Tribunal
+255,364,
+260A,365,Appeal to the High Court
+260B,366,
+261,367,Appeal to the Supreme Court
+262,368,
+263,377,"Revision, prejudicial to revenue"
+264,378,"Revision, other orders"
+265,369,
+266,370,
+267,371,
+268,372,
+268A,373,
+269,374,
+269SS,185,Cash loans and deposits accepted
+269ST,186,Cash receipts of two lakh or more
+269SU,187,Electronic payment modes
+269T,188,Cash repayment of loans
+270A,439,"Penalty, under-reported income"
+270AA,440,Immunity from penalty
+271A,441,"Penalty, books not kept"
+271AA,442,
+271AAC,439(11),Penalty on unexplained income
+271AAD,444,"Penalty, false or omitted entries"
+271AAE,445,
+271B,428(c),Tax audit default
+271BA,428(d),
+271C,448,"Penalty, TDS not deducted"
+271CA,449,
+271D,450,"Penalty, cash loans accepted"
+271DA,451,"Penalty, cash receipts"
+271DB,452,
+271E,453,"Penalty, cash loan repayment"
+271FA,427(3) / 454,
+271FAA,455,
+271FAB,456,
+271G,457,
+271GA,458,
+271GB,459,
+271GC,460,
+271H,461,"Penalty, TDS statements"
+271I,462,
+271J,463,"Penalty on professionals, wrong reports"
+271K,464,
+272A,465,"Penalty, not answering or complying"
+272AA,466,
+272B,467,"Penalty, PAN default"
+272BB,468,
+273A,469,
+273B,470,No penalty with reasonable cause
+274,471,Penalty procedure
+275,472,Time limit for penalty
+275A,473,
+275B,474,
+276,475,
+276B,476,"Prosecution, TDS not paid"
+276BB,477,
+276C,478,"Prosecution, wilful evasion"
+276CC,479,"Prosecution, no return"
+276CCC,480,
+276D,481,
+277,482,"Prosecution, false statement"
+277A,483,
+278,484,
+278A,485,
+278AA,486,
+278B,487,
+278C,488,
+278D,489,
+278E,490,
+279,491,
+279A,492,
+279B,493,
+280,494,
+280A,495,
+280B,496,
+280C,497,
+280D,498,
+281,499,Transfers void against tax dues
+281B,500,Provisional attachment
+282,501,Service of notice
+282A,502,
+283,503,
+284,504,
+285,505,
+285A,506,
+285B,507,
+285BA,508,Statement of financial transactions
+285BAA,509,
+285BB,510,
+286,511,
+287,512,
+287A,513 / 514,
+288,515,Authorised representatives
+288A,516,
+288B,516,
+289,517,
+290,518,
+291,519,
+292,520,
+292A,521,
+292B,522,Minor defects do not invalidate
+292BB,523,Notice deemed valid in some cases
+292C,524,
+292CC,525,
+293,526,
+293A,527,
+293B,528,
+293C,529,
+293D,532,
+294,530,
+294A,531,
+295,533,
+296,534,
+297,536,
+298,535,

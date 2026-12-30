@@ -1,0 +1,12 @@
+﻿Build a kit for a project named "Virtual CFO".
+
+I describe any business problem in plain words, such as falling margins, cash stuck with customers or a loan decision. It returns a two-page solution: the likely causes ranked by evidence, the numbers I should collect, three options with cost, benefit and risk, one clear recommendation, and a 30-day action plan.
+
+Rules for the kit
+1. It must ask for missing numbers instead of assuming them, and calculate everything with code.
+2. One thread studies causes, one builds the numbers, one argues against the recommendation, and a last thread joins them.
+3. It works with codes such as C-01 and rounded figures only. It never needs a client's name.
+
+Just build it and give me the zip.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

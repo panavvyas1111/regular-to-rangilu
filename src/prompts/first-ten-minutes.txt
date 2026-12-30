@@ -1,0 +1,10 @@
+I am a practising Chartered Accountant in India and I am new to Claude.
+
+Ask me five short questions, one at a time, about the work that takes most of my week. Wait for my answer before asking the next one. Do not ask for any client's name or figures.
+
+After the fifth answer, give me:
+1. A table of the three tasks you can help with first: the task, what I would give you, what you would give back, and the risk I must watch.
+2. The one task I should try today, with a ready prompt I can copy.
+3. The kind of information I must remove before I paste anything.
+
+Keep the whole answer to one page.

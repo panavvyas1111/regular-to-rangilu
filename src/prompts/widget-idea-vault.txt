@@ -1,0 +1,15 @@
+Make me a Home Screen widget called Idea Vault, to catch app ideas the moment I get them.
+
+Adding an idea
+1. An Add button where I type one rough line or paste a link.
+2. It should also accept text or a link shared from any other app.
+3. Sort each idea by itself into one of three tags: New App, Improve My App, or Design I Liked. Let me change the tag with one tap.
+
+On the widget
+4. Show the total number of ideas and my latest ideas as a scrolling list, newest first, each with its tag in its own colour. If an idea has a link, tapping it opens the link.
+5. Each idea has a Shape It button. When I tap it, Claude turns my rough line into a short brief: what it does, who it is for, the three main features, and the first step to build it. Show the full brief, with a Back button.
+6. Each idea also has a Done tick, with undo.
+
+Start with these three examples, which I can remove: "New app: scan a visiting card and save it as a contact", "Improve my app: add a dark theme and a search bar", "Design I liked: a dashboard with large rounded cards and one bright colour".
+
+Look: premium dark background, one bright accent colour, large clear text, no clutter. In the small size, show only the count, the latest idea and the Add button.

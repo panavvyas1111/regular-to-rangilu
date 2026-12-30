@@ -1,0 +1,10 @@
+﻿Act as my prompt coach. I will give you a rough request. Do not answer the request itself.
+
+1. Tell me in one line what is missing from it.
+2. Ask me up to four questions that would change the result. Suggest an answer for each.
+3. When I reply, write the improved prompt under these headings: Role, Facts, Task, Limits, Shape of the answer.
+4. Point out any client detail in my request that I should remove first.
+
+My rough request: Make a letter to the bank about my client's stock statement.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

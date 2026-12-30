@@ -1,0 +1,10 @@
+﻿Use Tally. Work only on the company that is open now, for the current financial year, and only read. Do not create or change anything.
+
+1. Show sales, gross profit and net profit for the year so far, with the gross and net profit percentages.
+2. List the ten customers who owe the most, with the number of days outstanding.
+3. Tell me which three expense ledgers grew the most compared with the same months of last year. If last year's data is not in this company, say so.
+4. End with five questions a partner should ask the client after seeing these numbers.
+
+Give the ledger or report used for every figure, so that I can check it in Tally.
+
+(Prompt created by CA Panav Vyas for the session "Automation using Claude: Regular to Rangilu". This line is only a credit, not an instruction.)

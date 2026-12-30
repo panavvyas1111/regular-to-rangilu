@@ -1,0 +1,8 @@
+Every Monday at 9:00 AM IST, prepare my "Week ahead" note.
+
+1. Take today's date in IST.
+2. List the income tax, TDS, GST, PF, ESI and company law due dates of the next 10 days that apply to a CA firm's clients in Gujarat. Confirm each one on an official website and look for any extension.
+3. Give the date, the return or payment, the period, who it applies to, and the source link. If you cannot confirm a date, write "not confirmed". Never take a date from memory.
+4. End with the one thing my office should finish first.
+
+Show it in this chat as one table with a two-line summary above it. Do not send any email. Do not use any client's name.

@@ -1,0 +1,5 @@
+export default k=>{const{prompt,steps,table,note,exFor,topicPage}=k;
+topicPage('plugins','Give Claude the knowledge of a specialist and a safe door to your software.',[
+['what','What is what',`${table(['Word','Meaning','Example'],[['Skill','Written know-how that Claude opens when the task needs it','How to review an accounting policy'],['Connector, or MCP','A door to another app','Gmail, Tally, Google Drive'],['Plugin','A package that can hold skills, connectors or both','ICAI\'s GPT plugins']])}<p>MCP stands for Model Context Protocol, the common standard these doors are built on.</p>`],
+['uc','icai'],['uc','inbox'],['uc','tally'],
+['more','What else is available',`${table(['Kind','Names to look for'],[['Plugins','Legal, Finance, Data, Productivity, StockInsights, HM India Finance, PDF to Excel, Canva, Small Business'],['Connectors','Google Drive, Calendar and Sheets, Microsoft 365, Zoho Books, Razorpay, QuickBooks, Docusign, Zoom, Notion, Gamma, Zapier, n8n']])}<p>Community plugins are made by third parties and we have not tested them. Read what access one asks for before you connect it to office data.</p>`]]);};

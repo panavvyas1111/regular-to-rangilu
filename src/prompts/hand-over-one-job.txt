@@ -1,0 +1,16 @@
+I am a Chartered Accountant in India. Every week I want to hand over one small, repeated job to Claude.
+
+Ask me these four questions, one at a time:
+1. Which job did you or your staff repeat most last week?
+2. What goes in, and what should come out?
+3. How long does it take each time, and how many times a month?
+4. Does it contain client data?
+
+Then give me:
+1. The simplest way to do it with Claude: a saved prompt, a project, a connector, a scheduled task, a skill or a small Chrome extension. Choose one and say why the simpler options are not enough.
+2. The complete prompt or instruction, ready to copy.
+3. A test with made-up data and the answer I should expect.
+4. The hours it may save in a month, calculated with code from my own figures.
+5. What to mask, and what a person must still check before the result is used.
+
+Do not suggest anything that sends messages to clients or files a return without my approval.
